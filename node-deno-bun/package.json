@@ -10,7 +10,7 @@
       "@rwap/jquery-ui-touch-punch": "^1.0.11",
       "@wekanteam/html-to-markdown": "^1.0.2",
       "dompurify": "^3.5.0",
-      "exceljs": "git+https://github.com/exceljs/exceljs.git",
+      "exceljs": "npm:@wekanteam/exceljs@^4.7.5",
       "file-type": "^22.3.0",
       "filesize": "^10.1.0",
       "jquery": "^3.7.1",
@@ -33,7 +33,6 @@
    },
    "overrides": {
       "decode-uri-component": "^0.5.1",
-      "stream-json": "^3.9.0",
-      "uuid": "^11.1.1"
+      "stream-json": "^3.9.0"
    }
 }
