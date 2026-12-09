@@ -31,6 +31,10 @@ import { MongoClient } from "mongodb";
 import { MongoClient as MongoClientLegacy } from "mongodb-legacy";
 ```
 
+The current MongoDB client requires Node.js 20.19 or later. The older test
+client remains pinned for the MongoDB 3.2 fixture and uses a direct loopback
+URI. Use the current client for any DNS SRV connection.
+
 #### WeKan Node.js 20, Bun and Deno
 
 - SE = Single Executeable at https://github.com/wekan/ferretdb/releases
