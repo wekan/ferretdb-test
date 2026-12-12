@@ -22,7 +22,7 @@
       "markdown-it-mathjax3": "^4.3.2",
       "minio": "^8.0.7",
       "moment": "^2.31.0",
-      "mongodb": "^6.1.0",
+      "mongodb": "^7.9.0",
       "mongodb-legacy": "npm:mongodb@^4.17.2",
       "mysql2": "^3.24.6",
       "nodemailer": "^10.6.1",
