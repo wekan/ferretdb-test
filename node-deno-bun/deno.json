@@ -11,7 +11,6 @@
     "ldapjs": "npm:ldapjs@^3.0.4",
     "markdown-it": "npm:markdown-it@^15.0.3",
     "markdown-it-emoji": "npm:markdown-it-emoji@^2.0.2",
-    "markdown-it-mathjax3": "npm:markdown-it-mathjax3@^4.3.2",
     "minio": "npm:minio@^8.0.7",
     "mongodb": "npm:mongodb@^7.9.1",
     "mongodb-legacy": "npm:mongodb@^4.17.2",

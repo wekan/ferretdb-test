@@ -2,6 +2,8 @@
 
 const assert = require('node:assert/strict');
 const test = require('node:test');
+const fs = require('node:fs');
+const path = require('node:path');
 const lock = require('./package-lock.json');
 
 test('the dependency graph excludes vulnerable glob copies', () => {
@@ -13,6 +15,12 @@ test('the dependency graph excludes vulnerable glob copies', () => {
         (major > 14 || (major === 14 && (minor > 0 || patch >= 6))),
       location + ' resolves glob ' + dependency.version,
     );
+  }
+});
+
+test('the fixture locks exclude the unused CSS selector parser', () => {
+  for (const name of ['package-lock.json', 'bun.lock', 'deno.lock']) {
+    assert.doesNotMatch(fs.readFileSync(path.join(__dirname, name), 'utf8'), /"css-what[@"/]/, name);
   }
 });
 
