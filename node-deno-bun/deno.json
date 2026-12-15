@@ -1,5 +1,7 @@
 {
+  "compilerOptions": { "experimentalDecorators": true, "emitDecoratorMetadata": true },
   "imports": {
+    "./src/entity/User": "./src/entity/User.ts",
     "jquery-ui-touch-punch": "npm:@rwap/jquery-ui-touch-punch@^1.0.11",
     "dompurify": "npm:dompurify@^3.5.0",
     "exceljs": "npm:exceljs@^4.3.0",
@@ -22,6 +24,6 @@
     "pg": "npm:pg@^8.11.1",
     "reflect-metadata": "npm:reflect-metadata@^0.1.13",
     "sqlite": "npm:sqlite@^5.0.1",
-    "typeorm": "npm:typeorm@^0.3.31"
+    "typeorm": "npm:typeorm@^1.1.4"
    }
 }

@@ -1,18 +1,19 @@
-import { Entity, ObjectIdColumn, ObjectId, Column } from "typeorm"
+import { Entity, ObjectIdColumn, Column } from "typeorm"
+import type { ObjectId } from "mongodb"
 
 @Entity()
 export class User {
 
     @ObjectIdColumn()
-    id: ObjectId
+    id!: ObjectId
 
     @Column()
-    firstName: string
+    firstName!: string
 
     @Column()
-    lastName: string
+    lastName!: string
 
     @Column()
-    age: number
+    age!: number
 
 }
