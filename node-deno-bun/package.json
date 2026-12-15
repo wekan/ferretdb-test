@@ -22,7 +22,7 @@
       "minio": "^8.0.7",
       "moment": "^2.31.0",
       "mongodb": "^7.9.1",
-      "mongodb-legacy": "npm:mongodb@^4.17.2",
+      "mongodb-legacy": "npm:mongodb@3.2.7",
       "mysql2": "^3.24.6",
       "nodemailer": "^10.6.1",
       "papaparse": "^5.4.1",

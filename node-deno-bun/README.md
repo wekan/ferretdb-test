@@ -28,13 +28,14 @@ const { MongoClient: MongoClientLegacy } = require("mongodb-legacy");
 ```
 // Deno imports using deno.json
 import { MongoClient } from "mongodb";
-import { MongoClient as MongoClientLegacy } from "mongodb-legacy";
+import legacyMongo from "mongodb-legacy";
+const { MongoClient: MongoClientLegacy } = legacyMongo;
 ```
 
-The current MongoDB client requires Node.js 20.19 or later. The older test
-client remains pinned for the MongoDB 3.2 fixture. The fixture uses a fixed
-loopback URI and enables `directConnection` to disable discovery of other
-servers. Use the current client for any DNS SRV connection.
+The current MongoDB client requires Node.js 20.19 or later. The MongoDB
+3.2 fixture pins driver 3.2.7 and connects to one fixed loopback endpoint.
+Driver 4.17.2 requires MongoDB 3.6 or later. Use the current client for
+any DNS SRV connection.
 
 #### WeKan Node.js 20, Bun and Deno
 

@@ -23,7 +23,7 @@ const legacycollectionname = "users";
 //const uri = "mongodb://127.0.0.1:27017/wekan";
 const legacyuri = "mongodb://127.0.0.1:27019";
 // Keep the legacy fixture on its fixed loopback endpoint.
-const legacyclient = new MongoClientLegacy(legacyuri, { directConnection: true });
+const legacyclient = new MongoClientLegacy(legacyuri, { useNewUrlParser: true, retryWrites: false });
 
 // MongoDB 6.x:
 const dbname = "meteor";
@@ -48,8 +48,8 @@ const sqliteclient = new MongoClient(sqliteuri);
 
 async function run() {
   try {
-    // MongoDB 3.2.21:
-    // Connect the client to the server (optional starting in v4.7)
+    // MongoDB 3.2.22:
+    // Open the legacy client before running fixture queries.
     await legacyclient.connect();
     // Send a ping to confirm a successful connection
     await legacyclient.db(legacydbname).command({ ping: 1 });

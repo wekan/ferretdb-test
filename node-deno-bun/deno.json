@@ -13,7 +13,7 @@
     "markdown-it-emoji": "npm:markdown-it-emoji@^2.0.2",
     "minio": "npm:minio@^8.0.7",
     "mongodb": "npm:mongodb@^7.9.1",
-    "mongodb-legacy": "npm:mongodb@^4.17.2",
+    "mongodb-legacy": "npm:mongodb@3.2.7",
     "mssql": "npm:mssql@^9.1.1",
     "mysql": "npm:mysql@^2.18.1",
     "nodemailer": "npm:nodemailer@^10.6.1",
