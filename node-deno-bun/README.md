@@ -32,8 +32,9 @@ import { MongoClient as MongoClientLegacy } from "mongodb-legacy";
 ```
 
 The current MongoDB client requires Node.js 20.19 or later. The older test
-client remains pinned for the MongoDB 3.2 fixture and uses a direct loopback
-URI. Use the current client for any DNS SRV connection.
+client remains pinned for the MongoDB 3.2 fixture. The fixture uses a fixed
+loopback URI and enables `directConnection` to disable discovery of other
+servers. Use the current client for any DNS SRV connection.
 
 #### WeKan Node.js 20, Bun and Deno
 

@@ -22,8 +22,8 @@ const legacydbname = "wekan";
 const legacycollectionname = "users";
 //const uri = "mongodb://127.0.0.1:27017/wekan";
 const legacyuri = "mongodb://127.0.0.1:27019";
-// Create a MongoClient with a MongoClientOptions object to set the Stable API version
-const legacyclient = new MongoClientLegacy(legacyuri);
+// Keep the legacy fixture on its fixed loopback endpoint.
+const legacyclient = new MongoClientLegacy(legacyuri, { directConnection: true });
 
 // MongoDB 6.x:
 const dbname = "meteor";
