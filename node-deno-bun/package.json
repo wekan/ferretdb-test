@@ -23,7 +23,7 @@
       "moment": "^2.31.0",
       "mongodb": "^7.9.1",
       "mongodb-legacy": "npm:mongodb@3.2.7",
-      "mysql2": "^3.24.6",
+      "mysql2": "^3.25.0",
       "nodemailer": "^10.6.1",
       "papaparse": "^5.4.1",
       "pg": "^8.11.3",
