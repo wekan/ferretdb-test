@@ -31,7 +31,7 @@
       "sqlite": "^5.0.1"
    },
    "overrides": {
-      "readdir-glob": { "minimatch": "^11.0.10" },
+      "readdir-glob": { "minimatch": "^11.0.25" },
       "decode-uri-component": "^0.5.1",
       "stream-json": "^3.9.0"
    }
